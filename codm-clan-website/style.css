@@ -1,24 +1,1182 @@
-/* NIGHTFALL — COD Mobile clan website */
-:root{--bg:#080b0e;--panel:#10161b;--panel2:#151e24;--text:#f2f5f3;--muted:#9ba8a8;--accent:#b8f34a;--line:#29343a}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;font-size:18px;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.page-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 78% 15%,rgba(184,243,74,.08),transparent 35%);z-index:-1}
-.site-header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(8,11,14,.92);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
-.brand{display:flex;align-items:center;gap:12px;font:800 18px 'Orbitron',sans-serif;letter-spacing:1px}.brand-mark{width:38px;height:38px;display:grid;place-items:center;background:var(--accent);color:#10150a;clip-path:polygon(0 0,100% 0,100% 75%,75% 100%,0 100%);font-size:22px}.brand-sub{display:block;font:600 9px 'Rajdhani',sans-serif;color:var(--muted);letter-spacing:2px;margin-top:4px}
-nav{display:flex;gap:34px}nav a{font:700 12px 'Orbitron',sans-serif;color:#c3ceca;letter-spacing:1px;transition:.2s}nav a:hover{color:var(--accent)}
-.menu-toggle{display:none;background:none;border:0;color:var(--accent);font-size:27px}
-.hero{min-height:680px;padding:105px 7% 80px;display:flex;align-items:center;position:relative;overflow:hidden}.hero-content{position:relative;z-index:2;max-width:650px}.eyebrow{font:700 11px 'Orbitron',sans-serif;letter-spacing:2px;color:var(--accent);margin-bottom:22px}.eyebrow span{display:inline-block;width:22px;height:2px;background:var(--accent);vertical-align:middle;margin-right:9px}
-h1,h2{font-family:'Orbitron',sans-serif;font-weight:800;line-height:.98;letter-spacing:-2px}h1{font-size:clamp(55px,8vw,105px)}h1 span,h2 span{color:var(--accent)}.hero-copy{color:#b5c0bd;font-size:21px;line-height:1.45;margin:28px 0 32px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn{min-height:48px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:20px;font:700 11px 'Orbitron',sans-serif;letter-spacing:1px;transition:.2s}.btn-primary{background:var(--accent);color:#10150a}.btn-primary:hover{background:#d1ff79;transform:translateY(-3px);box-shadow:0 8px 28px #b8f34a35}.btn-outline{border:1px solid #52605d;color:var(--text)}.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
-.hero-stats{display:flex;gap:44px;margin-top:65px}.hero-stats div{display:flex;flex-direction:column;gap:5px}.hero-stats strong{font:700 25px 'Orbitron',sans-serif;color:var(--accent)}.hero-stats span,.role{font:700 10px 'Orbitron',sans-serif;letter-spacing:1.5px;color:var(--muted)}
-.hero-art{position:absolute;right:5%;top:12%;width:44%;height:76%;border:1px solid #29343a;background:linear-gradient(135deg,#151e24 0%,#0b1014 55%,#17221c 100%);clip-path:polygon(12% 0,100% 0,100% 84%,87% 100%,0 100%,0 13%);display:grid;place-items:center;opacity:.95}.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,#b8f34a12 40.2%,transparent 41%),repeating-linear-gradient(0deg,transparent 0 49px,#ffffff08 50px),repeating-linear-gradient(90deg,transparent 0 49px,#ffffff08 50px)}.target{position:absolute;border:1px solid #b8f34a55;border-radius:50%;aspect-ratio:1}.target-one{width:65%}.target-two{width:42%}.target-one:before,.target-two:before{content:"";position:absolute;left:50%;top:-12%;height:124%;width:1px;background:#b8f34a35}.target-one:after,.target-two:after{content:"";position:absolute;top:50%;left:-12%;width:124%;height:1px;background:#b8f34a35}.art-label{font:800 clamp(80px,17vw,220px) 'Orbitron',sans-serif;color:#b8f34a;z-index:1;text-shadow:0 0 45px #b8f34a33}.art-label span{color:#fff}.vertical-text{position:absolute;right:18px;writing-mode:vertical-rl;font:700 9px 'Orbitron',sans-serif;letter-spacing:3px;color:#8b9a91}.hero-bottom{position:absolute;bottom:25px;left:7%;font:700 9px 'Orbitron',sans-serif;letter-spacing:2px;color:var(--muted)}.hero-bottom span{color:var(--accent);margin-left:12px}
-.section{padding:105px 7%;border-top:1px solid var(--line)}.about-section{display:grid;grid-template-columns:1fr 1fr;gap:8%;background:#0c1115}.section-heading h2,.section-top h2,.join-inner h2{font-size:clamp(37px,5vw,62px)}.about-copy{max-width:560px;padding-top:12px}.about-copy p{color:var(--muted);line-height:1.55;margin-bottom:18px}.about-copy .lead{font-size:25px;color:var(--text);font-weight:600;line-height:1.25}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}.tags span{font:700 9px 'Orbitron',sans-serif;letter-spacing:1px;padding:9px 12px;border:1px solid var(--line);color:var(--accent)}
-.section-top{display:flex;align-items:end;justify-content:space-between;margin-bottom:42px}.section-note{font:700 10px 'Orbitron',sans-serif;letter-spacing:1px;color:var(--muted);padding-bottom:6px}
-.roster-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.player-card{position:relative;min-height:250px;padding:24px 18px;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:.25s}.player-card:hover{transform:translateY(-6px);border-color:var(--accent)}.player-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #b8f34a18;border-radius:50%;right:-45px;top:35px}.player-number{position:absolute;right:15px;top:14px;font:700 11px 'Orbitron',sans-serif;color:#66736d}.player-avatar{width:92px;height:92px;margin:15px auto 25px;display:grid;place-items:center;background:linear-gradient(145deg,#26352b,#111a17);border:1px solid #526b3c;clip-path:polygon(20% 0,80% 0,100% 20%,100% 80%,80% 100%,20% 100%,0 80%,0 20%);font:800 25px 'Orbitron',sans-serif;color:var(--accent)}.player-card .role{text-align:center;color:var(--accent);font-size:9px}.player-card h3{text-align:center;font:700 14px 'Orbitron',sans-serif;margin:8px 0}.player-handle{text-align:center;color:var(--muted);font-size:14px}.edit-hint{font-size:13px;color:#73817a;margin-top:18px}
-.events-section{background:#0c1115}.event-list{border-top:1px solid var(--line)}.event{display:grid;grid-template-columns:100px 1fr auto;gap:25px;align-items:center;padding:24px 5px;border-bottom:1px solid var(--line)}.event-date{display:flex;align-items:center;gap:10px;color:var(--accent)}.event-date strong{font:700 32px 'Orbitron',sans-serif}.event-date span{font:700 9px 'Orbitron',sans-serif;letter-spacing:1px}.event h3{font:700 17px 'Orbitron',sans-serif;margin:6px 0}.event p:not(.role){color:var(--muted);font-size:15px}.event-status{font:700 9px 'Orbitron',sans-serif;letter-spacing:1px;color:var(--accent);border:1px solid #b8f34a55;padding:8px 10px}
-.join-section{padding:100px 7%;background:linear-gradient(110deg,#18251a,#0d1512 55%,#0a0e11);text-align:center;position:relative;overflow:hidden}.join-section:before{content:"NF";position:absolute;right:-25px;bottom:-100px;font:800 360px 'Orbitron',sans-serif;color:#ffffff08}.join-inner{position:relative;z-index:1}.join-inner h2{font-size:clamp(52px,8vw,88px)}.join-inner>p:not(.eyebrow){color:#b7c1ba;margin:22px auto 28px;max-width:520px}.small-note{font-size:12px!important;color:#829087!important;margin-top:15px!important}
-footer{padding:28px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line);color:#738078;font:700 9px 'Orbitron',sans-serif;letter-spacing:1px}.footer-brand{color:var(--text);font-size:14px}
-@media(max-width:900px){.hero-art{right:-12%;width:55%;opacity:.45}.hero-content{max-width:620px}.roster-grid{grid-template-columns:repeat(3,1fr)}.about-section{gap:4%}}
-@media(max-width:650px){.site-header{height:70px;padding:0 5%}.menu-toggle{display:block}nav{display:none;position:absolute;top:70px;left:0;right:0;padding:20px 6%;background:#0b1014;border-bottom:1px solid var(--line);flex-direction:column;gap:20px}nav.open{display:flex}.hero{min-height:690px;padding:90px 6% 80px;align-items:flex-start}.hero-art{width:90%;height:50%;right:-28%;top:30%;opacity:.23}.hero-copy{font-size:18px}.hero-stats{gap:24px;margin-top:52px}.hero-stats strong{font-size:21px}.section{padding:75px 6%}.about-section{grid-template-columns:1fr;gap:35px}.section-top{align-items:flex-start;gap:15px;flex-direction:column}.roster-grid{grid-template-columns:repeat(2,1fr)}.player-card{min-height:225px;padding:18px 10px}.player-avatar{width:75px;height:75px}.event{grid-template-columns:65px 1fr;gap:14px}.event-status{grid-column:2;justify-self:start}.event-date{align-items:flex-start;flex-direction:column;gap:2px}.event-date strong{font-size:25px}.join-section{padding:80px 6%}footer{padding:25px 6%;flex-direction:column;align-items:flex-start}footer>p{line-height:1.6}}
-@media(max-width:380px){.roster-grid{grid-template-columns:1fr 1fr}.hero-actions .btn{width:100%}.hero-stats{gap:16px}.hero-stats span{font-size:8px}}
+
+/* =========================================
+   NIGHTFALL APEX ESPORTS
+   Apex-inspired red, black, and dark theme
+========================================= */
+
+
+/* ===== 1. COLOR VARIABLES ===== */
+
+:root {
+  --bg: #080808;
+  --panel: #141416;
+  --panel2: #1d1d20;
+
+  --text: #f5f5f5;
+  --muted: #a5a5a9;
+
+  --accent: #e32636;
+  --accent-dark: #9e101d;
+  --accent-light: #ff4655;
+
+  --line: #333337;
+}
+
+
+/* ===== 2. GLOBAL RESET ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 18px;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ===== 3. BACKGROUND GLOW ===== */
+
+.page-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 78% 15%,
+      rgba(227, 38, 54, 0.13),
+      transparent 38%
+    );
+
+  z-index: -1;
+}
+
+
+/* ===== 4. HEADER AND NAVIGATION ===== */
+
+.site-header {
+  height: 82px;
+  padding: 0 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid var(--line);
+
+  background: rgba(8, 8, 8, 0.95);
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  backdrop-filter: blur(12px);
+}
+
+
+/* Website logo */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font: 800 18px 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+}
+
+
+/* Logo icon */
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+  place-items: center;
+
+  background: var(--accent);
+  color: white;
+
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 75%,
+    75% 100%,
+    0 100%
+  );
+
+  font-size: 22px;
+}
+
+
+/* Logo subtitle */
+
+.brand-sub {
+  display: block;
+
+  font: 600 9px 'Rajdhani', sans-serif;
+  color: var(--muted);
+
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+
+/* Navigation links */
+
+nav {
+  display: flex;
+  gap: 34px;
+}
+
+nav a {
+  font: 700 12px 'Orbitron', sans-serif;
+  color: #d0d0d0;
+
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent-light);
+  text-shadow: 0 0 12px rgba(227, 38, 54, 0.7);
+}
+
+
+/* Mobile menu button */
+
+.menu-toggle {
+  display: none;
+
+  background: none;
+  border: 0;
+
+  color: var(--accent-light);
+  font-size: 27px;
+
+  cursor: pointer;
+}
+
+
+/* ===== 5. HERO SECTION ===== */
+
+.hero {
+  min-height: 680px;
+  padding: 105px 7% 80px;
+
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      110deg,
+      #080808 45%,
+      #17090c 100%
+    );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+
+/* Small section labels */
+
+.eyebrow {
+  font: 700 11px 'Orbitron', sans-serif;
+
+  letter-spacing: 2px;
+  color: var(--accent-light);
+
+  margin-bottom: 22px;
+}
+
+.eyebrow span {
+  display: inline-block;
+
+  width: 22px;
+  height: 2px;
+
+  background: var(--accent);
+  vertical-align: middle;
+
+  margin-right: 9px;
+}
+
+
+/* Hero headings */
+
+h1,
+h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 800;
+
+  line-height: 0.98;
+  letter-spacing: -2px;
+}
+
+h1 {
+  font-size: clamp(55px, 8vw, 105px);
+}
+
+h1 span,
+h2 span {
+  color: var(--accent-light);
+}
+
+
+/* Hero description */
+
+.hero-copy {
+  color: #bcbcc0;
+
+  font-size: 21px;
+  line-height: 1.45;
+
+  margin: 28px 0 32px;
+}
+
+
+/* Hero buttons */
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  min-height: 48px;
+  padding: 0 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  font: 700 11px 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+
+/* Primary red button */
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+
+  border: 1px solid var(--accent);
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 12px rgba(227, 38, 54, 0.5),
+    0 8px 25px rgba(227, 38, 54, 0.25);
+}
+
+
+/* Secondary transparent button */
+
+.btn-outline {
+  border: 1px solid #626267;
+  color: var(--text);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent-light);
+
+  box-shadow: 0 0 12px rgba(227, 38, 54, 0.2);
+}
+
+
+/* ===== 6. HERO STATISTICS ===== */
+
+.hero-stats {
+  display: flex;
+  gap: 44px;
+
+  margin-top: 65px;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-stats strong {
+  font: 700 25px 'Orbitron', sans-serif;
+  color: var(--accent-light);
+}
+
+.hero-stats span,
+.role {
+  font: 700 10px 'Orbitron', sans-serif;
+
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+
+
+/* ===== 7. HERO ARTWORK ===== */
+
+.hero-art {
+  position: absolute;
+
+  right: 5%;
+  top: 12%;
+
+  width: 44%;
+  height: 76%;
+
+  border: 1px solid #51252a;
+
+  background:
+    linear-gradient(
+      135deg,
+      #251417 0%,
+      #101012 55%,
+      #240d12 100%
+    );
+
+  clip-path: polygon(
+    12% 0,
+    100% 0,
+    100% 84%,
+    87% 100%,
+    0 100%,
+    0 13%
+  );
+
+  display: grid;
+  place-items: center;
+
+  opacity: 0.95;
+}
+
+
+/* Grid pattern inside artwork */
+
+.hero-art:before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      115deg,
+      transparent 40%,
+      #e3263615 40.2%,
+      transparent 41%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 49px,
+      #ffffff08 50px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 49px,
+      #ffffff08 50px
+    );
+}
+
+
+/* Circular targeting elements */
+
+.target {
+  position: absolute;
+
+  border: 1px solid #e3263670;
+  border-radius: 50%;
+
+  aspect-ratio: 1;
+}
+
+.target-one {
+  width: 65%;
+}
+
+.target-two {
+  width: 42%;
+}
+
+
+/* Target crosshair lines */
+
+.target-one:before,
+.target-two:before {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  top: -12%;
+
+  height: 124%;
+  width: 1px;
+
+  background: #e3263650;
+}
+
+.target-one:after,
+.target-two:after {
+  content: "";
+
+  position: absolute;
+
+  top: 50%;
+  left: -12%;
+
+  width: 124%;
+  height: 1px;
+
+  background: #e3263650;
+}
+
+
+/* Main artwork text */
+
+.art-label {
+  font: 800 clamp(80px, 17vw, 220px) 'Orbitron', sans-serif;
+
+  color: var(--accent-light);
+
+  z-index: 1;
+
+  text-shadow: 0 0 45px #e3263655;
+}
+
+.art-label span {
+  color: white;
+}
+
+
+/* Vertical artwork text */
+
+.vertical-text {
+  position: absolute;
+
+  right: 18px;
+
+  writing-mode: vertical-rl;
+
+  font: 700 9px 'Orbitron', sans-serif;
+
+  letter-spacing: 3px;
+  color: #a5a5a9;
+}
+
+
+/* Scroll indicator */
+
+.hero-bottom {
+  position: absolute;
+
+  bottom: 25px;
+  left: 7%;
+
+  font: 700 9px 'Orbitron', sans-serif;
+
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+.hero-bottom span {
+  color: var(--accent-light);
+  margin-left: 12px;
+}
+
+
+/* ===== 8. GENERAL SECTION STYLING ===== */
+
+.section {
+  padding: 105px 7%;
+
+  border-top: 1px solid var(--line);
+}
+
+
+/* About section background */
+
+.about-section {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+
+  background: #101012;
+}
+
+
+/* Section headings */
+
+.section-heading h2,
+.section-top h2,
+.join-inner h2 {
+  font-size: clamp(37px, 5vw, 62px);
+}
+
+
+/* About description */
+
+.about-copy {
+  max-width: 560px;
+  padding-top: 12px;
+}
+
+.about-copy p {
+  color: var(--muted);
+
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.about-copy .lead {
+  font-size: 25px;
+
+  color: var(--text);
+  font-weight: 600;
+
+  line-height: 1.25;
+}
+
+
+/* Team values */
+
+.tags {
+  display: flex;
+
+  gap: 8px;
+  flex-wrap: wrap;
+
+  margin-top: 28px;
+}
+
+.tags span {
+  font: 700 9px 'Orbitron', sans-serif;
+
+  letter-spacing: 1px;
+  padding: 9px 12px;
+
+  border: 1px solid #63272d;
+  color: var(--accent-light);
+
+  background: #1a1012;
+}
+
+
+/* ===== 9. ROSTER SECTION ===== */
+
+.section-top {
+  display: flex;
+
+  align-items: end;
+  justify-content: space-between;
+
+  margin-bottom: 42px;
+}
+
+.section-note {
+  font: 700 10px 'Orbitron', sans-serif;
+
+  letter-spacing: 1px;
+  color: var(--muted);
+
+  padding-bottom: 6px;
+}
+
+
+/* Player card layout */
+
+.roster-grid {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+
+/* Individual player card */
+
+.player-card {
+  position: relative;
+
+  min-height: 250px;
+  padding: 24px 18px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #1c1c1f,
+      #101012
+    );
+
+  border: 1px solid #353539;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+}
+
+
+/* Player card hover effect */
+
+.player-card:hover {
+  transform: translateY(-6px);
+
+  border-color: var(--accent);
+
+  box-shadow: 0 8px 25px #e3263620;
+}
+
+
+/* Decorative player card circle */
+
+.player-card:after {
+  content: "";
+
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  border: 1px solid #e3263625;
+  border-radius: 50%;
+
+  right: -45px;
+  top: 35px;
+}
+
+
+/* Player number */
+
+.player-number {
+  position: absolute;
+
+  right: 15px;
+  top: 14px;
+
+  font: 700 11px 'Orbitron', sans-serif;
+
+  color: #858589;
+}
+
+
+/* Player avatar */
+
+.player-avatar {
+  width: 92px;
+  height: 92px;
+
+  margin: 15px auto 25px;
+
+  display: grid;
+  place-items: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #49171e,
+      #151517
+    );
+
+  border: 1px solid #a42c37;
+
+  clip-path: polygon(
+    20% 0,
+    80% 0,
+    100% 20%,
+    100% 80%,
+    80% 100%,
+    20% 100%,
+    0 80%,
+    0 20%
+  );
+
+  font: 800 25px 'Orbitron', sans-serif;
+
+  color: var(--accent-light);
+}
+
+
+/* Player role */
+
+.player-card .role {
+  text-align: center;
+
+  color: var(--accent-light);
+  font-size: 9px;
+}
+
+
+/* Player name */
+
+.player-card h3 {
+  text-align: center;
+
+  font: 700 14px 'Orbitron', sans-serif;
+
+  margin: 8px 0;
+}
+
+
+/* Player gaming username */
+
+.player-handle {
+  text-align: center;
+
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+/* Roster information */
+
+.edit-hint {
+  font-size: 13px;
+
+  color: #858589;
+  margin-top: 18px;
+}
+
+
+/* ===== 10. EVENTS SECTION ===== */
+
+.events-section {
+  background: #101012;
+}
+
+
+/* Events container */
+
+.event-list {
+  border-top: 1px solid var(--line);
+}
+
+
+/* Individual event row */
+
+.event {
+  display: grid;
+
+  grid-template-columns: 100px 1fr auto;
+  gap: 25px;
+
+  align-items: center;
+
+  padding: 24px 5px;
+
+  border-bottom: 1px solid var(--line);
+
+  transition: 0.3s;
+}
+
+.event:hover {
+  background: #191013;
+}
+
+
+/* Event date */
+
+.event-date {
+  display: flex;
+
+  align-items: center;
+  gap: 10px;
+
+  color: var(--accent-light);
+}
+
+.event-date strong {
+  font: 700 32px 'Orbitron', sans-serif;
+}
+
+.event-date span {
+  font: 700 9px 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+}
+
+
+/* Event title */
+
+.event h3 {
+  font: 700 17px 'Orbitron', sans-serif;
+  margin: 6px 0;
+}
+
+
+/* Event description */
+
+.event p:not(.role) {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+
+/* Event status */
+
+.event-status {
+  font: 700 9px 'Orbitron', sans-serif;
+
+  letter-spacing: 1px;
+
+  color: var(--accent-light);
+
+  border: 1px solid #9e2833;
+
+  background: #1e1013;
+
+  padding: 8px 10px;
+}
+
+
+/* ===== 11. JOIN SECTION ===== */
+
+.join-section {
+  padding: 100px 7%;
+
+  background:
+    linear-gradient(
+      110deg,
+      #300d12,
+      #171012 55%,
+      #090909
+    );
+
+  text-align: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* Large decorative background text */
+
+.join-section:before {
+  content: "NF";
+
+  position: absolute;
+
+  right: -25px;
+  bottom: -100px;
+
+  font: 800 360px 'Orbitron', sans-serif;
+
+  color: #ffffff08;
+}
+
+
+/* Join content */
+
+.join-inner {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Join heading */
+
+.join-inner h2 {
+  font-size: clamp(52px, 8vw, 88px);
+}
+
+
+/* Join description */
+
+.join-inner > p:not(.eyebrow) {
+  color: #c4bfc0;
+
+  margin: 22px auto 28px;
+
+  max-width: 520px;
+}
+
+
+/* Additional recruitment message */
+
+.small-note {
+  font-size: 12px !important;
+
+  color: #aaa0a2 !important;
+
+  margin-top: 15px !important;
+}
+
+
+/* ===== 12. FOOTER ===== */
+
+footer {
+  padding: 28px 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  border-top: 1px solid var(--line);
+
+  background: #070707;
+
+  color: #858589;
+
+  font: 700 9px 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+}
+
+
+/* Footer brand */
+
+.footer-brand {
+  color: var(--text);
+  font-size: 14px;
+}
+
+
+/* ===== 13. TABLET RESPONSIVENESS ===== */
+
+@media (max-width: 900px) {
+
+  .hero-art {
+    right: -12%;
+    width: 55%;
+    opacity: 0.45;
+  }
+
+  .hero-content {
+    max-width: 620px;
+  }
+
+  .roster-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-section {
+    gap: 4%;
+  }
+
+}
+
+
+/* ===== 14. MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 650px) {
+
+  /* Header */
+
+  .site-header {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+
+  /* Mobile navigation menu */
+
+  nav {
+    display: none;
+
+    position: absolute;
+
+    top: 70px;
+    left: 0;
+    right: 0;
+
+    padding: 20px 6%;
+
+    background: #101012;
+
+    border-bottom: 1px solid var(--line);
+
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+
+  /* Hero */
+
+  .hero {
+    min-height: 690px;
+
+    padding: 90px 6% 80px;
+
+    align-items: flex-start;
+  }
+
+  .hero-art {
+    width: 90%;
+    height: 50%;
+
+    right: -28%;
+    top: 30%;
+
+    opacity: 0.23;
+  }
+
+  .hero-copy {
+    font-size: 18px;
+  }
+
+
+  /* Hero statistics */
+
+  .hero-stats {
+    gap: 24px;
+    margin-top: 52px;
+  }
+
+  .hero-stats strong {
+    font-size: 21px;
+  }
+
+
+  /* General sections */
+
+  .section {
+    padding: 75px 6%;
+  }
+
+
+  /* About */
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+
+  /* Section headings */
+
+  .section-top {
+    align-items: flex-start;
+
+    gap: 15px;
+
+    flex-direction: column;
+  }
+
+
+  /* Roster */
+
+  .roster-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .player-card {
+    min-height: 225px;
+    padding: 18px 10px;
+  }
+
+  .player-avatar {
+    width: 75px;
+    height: 75px;
+  }
+
+
+  /* Events */
+
+  .event {
+    grid-template-columns: 65px 1fr;
+    gap: 14px;
+  }
+
+  .event-status {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .event-date {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .event-date strong {
+    font-size: 25px;
+  }
+
+
+  /* Join section */
+
+  .join-section {
+    padding: 80px 6%;
+  }
+
+
+  /* Footer */
+
+  footer {
+    padding: 25px 6%;
+
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  footer > p {
+    line-height: 1.6;
+  }
+
+}
+
+
+/* ===== 15. SMALL MOBILE DEVICES ===== */
+
+@media (max-width: 380px) {
+
+  .roster-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    gap: 16px;
+  }
+
+  .hero-stats span {
+    font-size: 8px;
+  }
+
+}
