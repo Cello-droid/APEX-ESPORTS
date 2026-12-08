@@ -1,41 +1,62 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+  <!-- Defines the character encoding -->
   <meta charset="UTF-8" />
+
+  <!-- Makes the website responsive on mobile devices -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Website description for search engines -->
   <meta name="description" content="Official website of NIGHTFALL Apex Esports. A competitive esports team driven by teamwork, skill, and victory." />
 
+  <!-- Website title displayed in the browser tab -->
   <title>NIGHTFALL | Apex Esports</title>
 
+  <!-- Connects to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+  <!-- Imports Orbitron and Rajdhani fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+  <!-- Links the external CSS stylesheet -->
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
+  <!-- Background glow effect -->
   <div class="page-glow"></div>
 
-  <!-- HEADER -->
+
+  <!-- ================= HEADER SECTION ================= -->
+  <!-- Contains the website logo and navigation menu -->
+
   <header class="site-header">
 
+    <!-- Website logo and brand name -->
     <a class="brand" href="#home" aria-label="Nightfall home">
+
+      <!-- Logo letter -->
       <span class="brand-mark">N</span>
 
+      <!-- Clan name and subtitle -->
       <span>
         NIGHTFALL
         <span class="brand-sub">APEX ESPORTS</span>
       </span>
+
     </a>
 
+    <!-- Mobile navigation toggle button -->
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
       ☰
     </button>
 
+    <!-- Main navigation links -->
     <nav id="navLinks">
       <a href="#home">HOME</a>
       <a href="#about">ABOUT</a>
@@ -46,51 +67,69 @@
 
   </header>
 
+
+  <!-- ================= MAIN CONTENT ================= -->
   <main>
 
-    <!-- HERO SECTION -->
+
+    <!-- ================= HERO SECTION ================= -->
+    <!-- Main landing area introducing the esports organization -->
+
     <section class="hero" id="home">
 
       <div class="hero-content">
 
+        <!-- Small introductory label -->
         <p class="eyebrow">
           <span></span> PROFESSIONAL APEX ESPORTS TEAM
         </p>
 
+        <!-- Main website headline -->
         <h1>
           WE OWN
           <br>
           <span>THE ARENA.</span>
         </h1>
 
+        <!-- Short introduction about the team -->
         <p class="hero-copy">
           Built on teamwork. Driven by competition. United by victory.
           <br>
           Welcome to the official home of NIGHTFALL APEX ESPORTS.
         </p>
 
+        <!-- Hero section action buttons -->
         <div class="hero-actions">
+
+          <!-- Navigates to the recruitment section -->
           <a class="btn btn-primary" href="#join">
             JOIN THE TEAM <span>↗</span>
           </a>
 
+          <!-- Navigates to the team roster -->
           <a class="btn btn-outline" href="#roster">
             MEET THE ROSTER
           </a>
+
         </div>
 
+
+        <!-- Team statistics -->
         <div class="hero-stats">
 
+          <!-- Total team members -->
           <div>
             <strong>05</strong>
             <span>TEAM MEMBERS</span>
           </div>
 
+          <!-- Year the organization was established -->
           <div>
             <strong>2024</strong>
             <span>ESTABLISHED</span>
           </div>
 
+          <!-- Team location -->
           <div>
             <strong>PH</strong>
             <span>BASED IN</span>
@@ -100,21 +139,28 @@
 
       </div>
 
+
+      <!-- Decorative esports artwork -->
       <div class="hero-art" aria-label="Abstract esports artwork">
 
+        <!-- Circular target designs -->
         <div class="target target-one"></div>
         <div class="target target-two"></div>
 
+        <!-- Team logo text -->
         <div class="art-label">
           NF<span>//</span>01
         </div>
 
+        <!-- Decorative vertical text -->
         <div class="vertical-text">
           COMPETITION • STRATEGY • VICTORY
         </div>
 
       </div>
 
+
+      <!-- Scroll indicator at the bottom of the hero section -->
       <div class="hero-bottom">
         SCROLL TO EXPLORE <span>↓</span>
       </div>
@@ -122,9 +168,13 @@
     </section>
 
 
-    <!-- ABOUT SECTION -->
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <!-- Provides information about NIGHTFALL Apex Esports -->
+
     <section class="section about-section" id="about">
 
+      <!-- About section heading -->
       <div class="section-heading">
 
         <p class="eyebrow">01 / WHO WE ARE</p>
@@ -137,13 +187,17 @@
 
       </div>
 
+
+      <!-- About section descriptions -->
       <div class="about-copy">
 
+        <!-- Main team introduction -->
         <p class="lead">
           We are NIGHTFALL — an esports team built around passion,
           dedication, teamwork, and competitive excellence.
         </p>
 
+        <!-- Description of the team's mission and goals -->
         <p>
           Our team is committed to developing skilled players,
           creating competitive opportunities, and building a strong
@@ -151,11 +205,14 @@
           continuous improvement, we aim to compete at the highest level.
         </p>
 
+        <!-- Additional team message -->
         <p>
           Every tournament is an opportunity to prove ourselves.
           Every challenge makes our team stronger.
         </p>
 
+
+        <!-- Displays the team's core values -->
         <div class="tags">
           <span>TEAMWORK</span>
           <span>COMPETITIVE GAMING</span>
@@ -167,9 +224,13 @@
     </section>
 
 
-    <!-- ROSTER SECTION -->
+
+    <!-- ================= ROSTER SECTION ================= -->
+    <!-- Displays the members and players of the esports team -->
+
     <section class="section roster-section" id="roster">
 
+      <!-- Roster section heading -->
       <div class="section-top">
 
         <div>
@@ -181,28 +242,40 @@
           </h2>
         </div>
 
+        <!-- Short roster slogan -->
         <p class="section-note">
           ONE TEAM. ONE DREAM.
         </p>
 
       </div>
 
+
+      <!-- Container for all player profile cards -->
       <div class="roster-grid">
 
+
+        <!-- Player 1: Team Captain -->
         <article class="player-card captain">
 
+          <!-- Player identification number -->
           <div class="player-number">01</div>
+
+          <!-- Player avatar or initials -->
           <div class="player-avatar">NF</div>
 
+          <!-- Player position -->
           <p class="role">TEAM CAPTAIN</p>
 
+          <!-- Player name -->
           <h3>YOUR NAME</h3>
 
+          <!-- Player gaming username -->
           <p class="player-handle">@yourign</p>
 
         </article>
 
 
+        <!-- Player 2 profile -->
         <article class="player-card">
 
           <div class="player-number">02</div>
@@ -217,6 +290,7 @@
         </article>
 
 
+        <!-- Player 3 profile -->
         <article class="player-card">
 
           <div class="player-number">03</div>
@@ -231,6 +305,7 @@
         </article>
 
 
+        <!-- Player 4 profile -->
         <article class="player-card">
 
           <div class="player-number">04</div>
@@ -245,6 +320,7 @@
         </article>
 
 
+        <!-- Player 5 profile -->
         <article class="player-card">
 
           <div class="player-number">05</div>
@@ -260,6 +336,8 @@
 
       </div>
 
+
+      <!-- Reminder to customize the player profiles -->
       <p class="edit-hint">
         Meet the players representing NIGHTFALL in the competitive esports scene.
       </p>
@@ -267,9 +345,13 @@
     </section>
 
 
-    <!-- EVENTS SECTION -->
+
+    <!-- ================= EVENTS SECTION ================= -->
+    <!-- Displays upcoming esports activities and team events -->
+
     <section class="section events-section" id="events">
 
+      <!-- Events section heading -->
       <div class="section-top">
 
         <div>
@@ -281,21 +363,28 @@
           </h2>
         </div>
 
+        <!-- Events section slogan -->
         <p class="section-note">
           TRAIN HARD. COMPETE HARDER.
         </p>
 
       </div>
 
+
+      <!-- Container for event information -->
       <div class="event-list">
 
+
+        <!-- Event 1: Regular team training -->
         <article class="event">
 
+          <!-- Event number and schedule -->
           <div class="event-date">
             <strong>01</strong>
             <span>WEEKLY</span>
           </div>
 
+          <!-- Event title and description -->
           <div>
 
             <p class="role">REGULAR PRACTICE</p>
@@ -309,11 +398,13 @@
 
           </div>
 
+          <!-- Event availability status -->
           <span class="event-status">RECURRING</span>
 
         </article>
 
 
+        <!-- Event 2: Competitive scrimmage -->
         <article class="event">
 
           <div class="event-date">
@@ -339,6 +430,7 @@
         </article>
 
 
+        <!-- Event 3: Player recruitment -->
         <article class="event">
 
           <div class="event-date">
@@ -368,27 +460,34 @@
     </section>
 
 
-    <!-- JOIN SECTION -->
+
+    <!-- ================= JOIN US SECTION ================= -->
+    <!-- Encourages interested players to join NIGHTFALL -->
+
     <section class="join-section" id="join">
 
       <div class="join-inner">
 
+        <!-- Recruitment section introduction -->
         <p class="eyebrow">
           04 / YOUR JOURNEY STARTS HERE
         </p>
 
+        <!-- Recruitment headline -->
         <h2>
           READY TO
           <br>
           <span>COMPETE?</span>
         </h2>
 
+        <!-- Recruitment description -->
         <p>
           Are you passionate about competitive gaming?
           Become part of a team that values teamwork,
           discipline, dedication, and excellence.
         </p>
 
+        <!-- Button linking to the team's Discord community -->
         <a class="btn btn-primary"
            href="https://discord.com/"
            target="_blank"
@@ -398,6 +497,7 @@
 
         </a>
 
+        <!-- Additional recruitment information -->
         <p class="small-note">
           Follow our community and stay updated with team announcements,
           recruitment, and upcoming competitions.
@@ -410,9 +510,13 @@
   </main>
 
 
-  <!-- FOOTER -->
+
+  <!-- ================= FOOTER SECTION ================= -->
+  <!-- Displays the organization name and copyright information -->
+
   <footer>
 
+    <!-- Footer logo and organization name -->
     <a class="brand footer-brand" href="#home">
 
       <span class="brand-mark">N</span>
@@ -424,16 +528,22 @@
 
     </a>
 
+
+    <!-- Organization disclaimer -->
     <p>
       INDEPENDENT ESPORTS TEAM. BUILT BY GAMERS, DRIVEN BY COMPETITION.
     </p>
 
+
+    <!-- Automatically displays the current year -->
     <span>
       © <span id="year"></span> NIGHTFALL ESPORTS
     </span>
 
   </footer>
 
+
+  <!-- Links the external JavaScript file for website functionality -->
   <script src="script.js"></script>
 
 </body>
