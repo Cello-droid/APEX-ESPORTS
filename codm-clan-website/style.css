@@ -1180,3 +1180,158 @@ footer {
   }
 
 }
+
+/* ========================================
+   EDITABLE ROSTER STYLES
+======================================== */
+
+.roster-controls {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.roster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.player-card {
+    background: #141416;
+    border: 1px solid #333337;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.player-card:hover {
+    border-color: #e32636;
+    transform: translateY(-5px);
+}
+
+.player-card h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.player-card p {
+    color: #a5a5a9;
+    margin-bottom: 8px;
+}
+
+.player-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #e32636;
+    color: white;
+}
+
+.delete-btn {
+    background: #333337;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #ff4655;
+}
+
+.delete-btn:hover {
+    background: #55555a;
+}
+
+/* PLAYER MODAL */
+
+.player-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.player-modal.active {
+    display: flex;
+}
+
+.player-modal-content {
+    background: #141416;
+    border: 1px solid #e32636;
+    border-radius: 12px;
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.player-modal-content h2 {
+    color: #e32636;
+    margin-bottom: 20px;
+}
+
+.player-modal-content label {
+    display: block;
+    color: #ffffff;
+    margin: 12px 0 6px;
+}
+
+.player-modal-content input {
+    width: 100%;
+    padding: 12px;
+    background: #080808;
+    border: 1px solid #333337;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+.player-modal-content input:focus {
+    border-color: #e32636;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: #333337;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+@media (max-width: 480px) {
+    .player-modal-content {
+        padding: 20px;
+    }
+
+    .modal-buttons {
+        flex-direction: column;
+    }
+}
